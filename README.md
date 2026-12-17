@@ -1,16 +1,18 @@
-## Hi there 👋
+### Hi, I'm Angelo Manzanares 👋
 
-<!--
-**angelomanz/angelomanz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Cybersecurity Analyst & Python Developer focused on threat detection, network security, and security automation.
 
-Here are some ideas to get you started:
+#### 🛡️ Focus Areas & Skills
+- **Security Operations:** SIEM Monitoring, Log Analysis, Incident Response, Phishing Triage
+- **Tools & Platforms:** Wireshark, Nmap, Splunk / Wazuh, Linux, VirtualBox / VMware
+- **Programming & Scripting:** Python (Automation, Log Parsing, Data Analysis), Bash, Git/GitHub
+- **Frameworks:** NIST Cybersecurity Framework (CSF), MITRE ATT&CK
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 📌 Featured Projects
+- **[Home Lab SIEM Detection](#)** – Simulated brute-force and network attacks in a virtual lab and built custom detection alerts.
+- **[Python Log Analyzer](#)** – Automated script to parse authentication logs and flag suspicious IP activity.
+- **[Vulnerability & Malware Analysis Write-ups](#)** – Detailed reports and remediation steps from isolated sandbox labs.
+
+#### 📫 Connect With Me
+- **LinkedIn:** [Your LinkedIn URL]
+- **Certifications / Platforms:** TryHackMe / Hack The Box / CompTIA Security+ (In Progress)
